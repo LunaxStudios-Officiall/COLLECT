@@ -4,6 +4,10 @@
 
 Copyright © 2025 LunarX Studios. Todos os direitos reservados.
 
+<!-- collect-license-navigation -->
+**Neste documento:** [Uso](#1-licença-de-uso) · [Redistribuição](#2-redistribuição) · [Código e assets](#4-código-assets-e-conteúdo) · [Resumo](#16-resumo-não-vinculante)
+<!-- /collect-license-navigation -->
+
 ### IMPORTANTE
 
 COLLECT é um software proprietário. Esta licença NÃO é uma licença open source e não concede
@@ -11,6 +15,9 @@ permissão geral para copiar, modificar, redistribuir, publicar, sublicenciar, v
 trabalhos derivados do jogo.
 
 Ao baixar, instalar, executar ou utilizar COLLECT, você concorda com os termos abaixo.
+
+
+---
 
 ## 1. LICENÇA DE USO
 
@@ -32,6 +39,7 @@ Sem autorização prévia e expressa da LunarX Studios, é proibido:
 - **b)** reenviar, republicar, espelhar, hospedar ou disponibilizar o jogo para terceiros;
 - **c)** publicar o jogo em outros sites, lojas, repositórios, serviços de armazenamento,
    torrents, fóruns, redes sociais ou plataformas de distribuição;
+
 - **d)** incluir o jogo em coletâneas, pacotes, launchers ou instaladores de terceiros;
 - **e)** fornecer cópias do jogo a outras pessoas ou organizações.
 
@@ -46,6 +54,7 @@ Sem autorização prévia e expressa da LunarX Studios, é proibido:
 - **c)** alterar o jogo para remover créditos, avisos, identidade ou mecanismos de proteção;
 - **d)** publicar traduções, remasters, remakes ou adaptações que reutilizem materiais protegidos
    do COLLECT;
+
 - **e)** utilizar o jogo ou partes substanciais dele como base para um produto derivado destinado
    à distribuição.
 
@@ -70,6 +79,9 @@ incluindo, entre outros:
 
 A simples possibilidade técnica de acessar ou extrair um arquivo não constitui autorização
 para reutilizá-lo.
+
+
+---
 
 ## 5. USO COMERCIAL
 
@@ -110,6 +122,9 @@ exceto quando necessário para identificar corretamente o jogo original.
 Nenhum produto, modificação, página, serviço ou distribuição não autorizada poderá ser apresentada
 como oficial, patrocinada, endossada ou aprovada pela LunarX Studios.
 
+
+---
+
 ## 9. COMPONENTES DE TERCEIROS
 
 COLLECT pode incluir bibliotecas, engines, fontes, ferramentas, assets ou outros componentes
@@ -147,6 +162,9 @@ destes termos.
 O encerramento não elimina responsabilidades decorrentes de atos realizados antes da violação
 nem transforma uso anteriormente não autorizado em uso autorizado.
 
+
+---
+
 ## 13. EXCEÇÕES LEGAIS OBRIGATÓRIAS
 
 Nada nesta licença pretende afastar direitos, limitações, exceções ou permissões que sejam
@@ -164,15 +182,20 @@ licenciamento, publicação, tradução, port, adaptação ou outra utilização
 deverá ser concedida separadamente e de forma expressa pela LunarX Studios ou pelo titular de
 direitos competente.
 
+
+---
+
 ## 16. RESUMO NÃO VINCULANTE
 
 **PERMITIDO:**
+
 - baixar o jogo pelos canais oficiais;
 - instalar;
 - jogar para uso pessoal;
 - manter uma cópia pessoal de segurança.
 
 **NÃO PERMITIDO SEM AUTORIZAÇÃO:**
+
 - redistribuir;
 - repostar ou espelhar;
 - vender;
